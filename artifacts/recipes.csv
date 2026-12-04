@@ -1,0 +1,253 @@
+meal_id,ingredient,qty_per_serving,unit
+1062,tea/coffee base,15.0,g
+1062,milk,150.0,ml
+1062,sugar,20.0,g
+1062,ice,100.0,g
+1062,olive oil,10.0,ml
+1109,jasmine rice,198.0,g
+1109,chicken,110.0,g
+1109,vegetables,66.0,g
+1109,egg,1.0,pc
+1109,masala spice mix,8.8,g
+1198,potato,157.5,g
+1198,cooking oil,21.0,ml
+1198,salt,2.1,g
+1198,thai curry paste,15.8,g
+1207,tea/coffee base,15.0,g
+1207,milk,150.0,ml
+1207,sugar,20.0,g
+1207,ice,100.0,g
+1207,herb seasoning,3.0,g
+1216,dry pasta,104.5,g
+1216,tomato sauce,114.0,g
+1216,cheese,28.5,g
+1216,garlic,4.8,g
+1216,olive oil,9.5,ml
+1230,tea/coffee base,13.5,g
+1230,milk,135.0,ml
+1230,sugar,18.0,g
+1230,ice,90.0,g
+1230,herb seasoning,2.7,g
+1247,basmati rice,150.0,g
+1247,chicken,120.0,g
+1247,onion,50.0,g
+1247,yogurt,30.0,g
+1247,ghee,15.0,g
+1247,masala spice mix,8.0,g
+1248,tea/coffee base,15.8,g
+1248,milk,157.5,ml
+1248,sugar,21.0,g
+1248,ice,105.0,g
+1248,masala spice mix,8.4,g
+1311,potato,142.5,g
+1311,cooking oil,19.0,ml
+1311,salt,1.9,g
+1311,thai curry paste,14.3,g
+1438,stock,315.0,ml
+1438,vegetables,84.0,g
+1438,chicken,52.5,g
+1438,cream,21.0,ml
+1438,thai curry paste,15.8,g
+1445,shrimp,135.0,g
+1445,garlic,7.2,g
+1445,butter,13.5,g
+1445,vegetables,45.0,g
+1445,herb seasoning,2.7,g
+1525,flour,72.0,g
+1525,potato,54.0,g
+1525,cooking oil,22.5,ml
+1525,onion,27.0,g
+1525,thai curry paste,13.5,g
+1543,main protein,126.0,g
+1543,vegetables,84.0,g
+1543,cooking oil,15.8,ml
+1543,masala spice mix,8.4,g
+1558,pizza dough,231.0,g
+1558,tomato sauce,84.0,g
+1558,cheese,126.0,g
+1558,topping meat,63.0,g
+1558,herb seasoning,3.2,g
+1571,fish fillet,171.0,g
+1571,lemon,0.25,pc
+1571,garlic,7.6,g
+1571,cooking oil,14.3,ml
+1571,herb seasoning,2.9,g
+1727,jasmine rice,180.0,g
+1727,chicken,100.0,g
+1727,vegetables,60.0,g
+1727,egg,1.0,pc
+1727,masala spice mix,8.0,g
+1754,bread,2.0,slice
+1754,chicken,77.0,g
+1754,cheese,27.5,g
+1754,lettuce,22.0,g
+1754,olive oil,11.0,ml
+1770,basmati rice,135.0,g
+1770,chicken,108.0,g
+1770,onion,45.0,g
+1770,yogurt,27.0,g
+1770,ghee,13.5,g
+1770,masala spice mix,7.2,g
+1778,tea/coffee base,15.8,g
+1778,milk,157.5,ml
+1778,sugar,21.0,g
+1778,ice,105.0,g
+1778,olive oil,10.5,ml
+1803,potato,157.5,g
+1803,cooking oil,21.0,ml
+1803,salt,2.1,g
+1803,thai curry paste,15.8,g
+1847,stock,300.0,ml
+1847,vegetables,80.0,g
+1847,chicken,50.0,g
+1847,cream,20.0,ml
+1847,thai curry paste,15.0,g
+1878,chicken,126.0,g
+1878,flour,31.5,g
+1878,cooking oil,21.0,ml
+1878,dipping sauce,26.2,ml
+1878,thai curry paste,15.8,g
+1885,tea/coffee base,13.5,g
+1885,milk,135.0,ml
+1885,sugar,18.0,g
+1885,ice,90.0,g
+1885,thai curry paste,13.5,g
+1902,basmati rice,150.0,g
+1902,chicken,120.0,g
+1902,onion,50.0,g
+1902,yogurt,30.0,g
+1902,ghee,15.0,g
+1902,masala spice mix,8.0,g
+1962,pizza dough,220.0,g
+1962,tomato sauce,80.0,g
+1962,cheese,120.0,g
+1962,topping meat,60.0,g
+1962,herb seasoning,3.0,g
+1971,bread,2.0,slice
+1971,chicken,66.5,g
+1971,cheese,23.8,g
+1971,lettuce,19.0,g
+1971,olive oil,9.5,ml
+1993,tea/coffee base,15.8,g
+1993,milk,157.5,ml
+1993,sugar,21.0,g
+1993,ice,105.0,g
+1993,thai curry paste,15.8,g
+2104,fish fillet,198.0,g
+2104,lemon,0.25,pc
+2104,garlic,8.8,g
+2104,cooking oil,16.5,ml
+2104,herb seasoning,3.3,g
+2126,dry pasta,104.5,g
+2126,tomato sauce,114.0,g
+2126,cheese,28.5,g
+2126,garlic,4.8,g
+2126,olive oil,9.5,ml
+2139,tea/coffee base,16.5,g
+2139,milk,165.0,ml
+2139,sugar,22.0,g
+2139,ice,110.0,g
+2139,masala spice mix,8.8,g
+2290,jasmine rice,162.0,g
+2290,chicken,90.0,g
+2290,vegetables,54.0,g
+2290,egg,1.0,pc
+2290,masala spice mix,7.2,g
+2304,main protein,132.0,g
+2304,vegetables,88.0,g
+2304,cooking oil,16.5,ml
+2304,masala spice mix,8.8,g
+2306,dry pasta,104.5,g
+2306,tomato sauce,114.0,g
+2306,cheese,28.5,g
+2306,garlic,4.8,g
+2306,olive oil,9.5,ml
+2322,tea/coffee base,15.0,g
+2322,milk,150.0,ml
+2322,sugar,20.0,g
+2322,ice,100.0,g
+2322,herb seasoning,3.0,g
+2444,shrimp,165.0,g
+2444,garlic,8.8,g
+2444,butter,16.5,g
+2444,vegetables,55.0,g
+2444,herb seasoning,3.3,g
+2490,lettuce,90.0,g
+2490,tomato,54.0,g
+2490,cucumber,45.0,g
+2490,dressing,27.0,ml
+2490,olive oil,9.0,ml
+2492,main protein,120.0,g
+2492,vegetables,80.0,g
+2492,cooking oil,15.0,ml
+2492,masala spice mix,8.0,g
+2494,stock,330.0,ml
+2494,vegetables,88.0,g
+2494,chicken,55.0,g
+2494,cream,22.0,ml
+2494,thai curry paste,16.5,g
+2539,tea/coffee base,16.5,g
+2539,milk,165.0,ml
+2539,sugar,22.0,g
+2539,ice,110.0,g
+2539,thai curry paste,16.5,g
+2569,lettuce,110.0,g
+2569,tomato,66.0,g
+2569,cucumber,55.0,g
+2569,dressing,33.0,ml
+2569,olive oil,11.0,ml
+2577,chicken,120.0,g
+2577,flour,30.0,g
+2577,cooking oil,20.0,ml
+2577,dipping sauce,25.0,ml
+2577,thai curry paste,15.0,g
+2581,pizza dough,209.0,g
+2581,tomato sauce,76.0,g
+2581,cheese,114.0,g
+2581,topping meat,57.0,g
+2581,herb seasoning,2.9,g
+2631,tea/coffee base,14.3,g
+2631,milk,142.5,ml
+2631,sugar,19.0,g
+2631,ice,95.0,g
+2631,masala spice mix,7.6,g
+2640,chicken,108.0,g
+2640,flour,27.0,g
+2640,cooking oil,18.0,ml
+2640,dipping sauce,22.5,ml
+2640,thai curry paste,13.5,g
+2664,lettuce,110.0,g
+2664,tomato,66.0,g
+2664,cucumber,55.0,g
+2664,dressing,33.0,ml
+2664,olive oil,11.0,ml
+2704,flour,88.0,g
+2704,potato,66.0,g
+2704,cooking oil,27.5,ml
+2704,onion,33.0,g
+2704,thai curry paste,16.5,g
+2707,tea/coffee base,15.0,g
+2707,milk,150.0,ml
+2707,sugar,20.0,g
+2707,ice,100.0,g
+2707,olive oil,10.0,ml
+2760,flour,72.0,g
+2760,potato,54.0,g
+2760,cooking oil,22.5,ml
+2760,onion,27.0,g
+2760,thai curry paste,13.5,g
+2826,bread,2.0,slice
+2826,chicken,66.5,g
+2826,cheese,23.8,g
+2826,lettuce,19.0,g
+2826,olive oil,9.5,ml
+2867,shrimp,150.0,g
+2867,garlic,8.0,g
+2867,butter,15.0,g
+2867,vegetables,50.0,g
+2867,herb seasoning,3.0,g
+2956,fish fillet,171.0,g
+2956,lemon,0.25,pc
+2956,garlic,7.6,g
+2956,cooking oil,14.3,ml
+2956,herb seasoning,2.9,g

@@ -1,0 +1,9 @@
+,LSTM,TFT,LSTM+TFT
+"round 1:
+log1p + MSE",26.86,27.46,
+"round 2:
+L1 + global min-max",26.83,45.64,
+"round 3:
+L1 + per-series scale",27.8,26.81,26.8
+"round 4 (final):
++ promo, bias, weighted ens.",27.98,26.91,26.71

@@ -1,0 +1,5 @@
+,MA(k=12),LSTM,TFT,LSTM+TFT
+center × meal,38.2,27.98,26.91,26.71
+meal (all centers),28.22,15.73,13.87,13.81
+category × center,26.45,17.5,17.16,16.77
+center (all meals),11.8,8.21,7.42,7.58

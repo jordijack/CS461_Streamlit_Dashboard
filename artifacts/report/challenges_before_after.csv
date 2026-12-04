@@ -1,0 +1,5 @@
+model,1 gap to 20% before,1 gap to 20% after,2 bias % before,2 bias % after,3 RMSE/MAE before,3 RMSE/MAE after,3 WMAPE Q4 series after,4 weekly WMAPE range after
+MA(k=12),18.2,18.2,10.26,10.26,1.85,1.85,31.09,32.1-45.1
+LSTM,7.8,7.98,-0.58,-2.26,1.77,1.73,23.29,23.2-31.3
+TFT,6.81,6.91,-5.52,-1.1,1.69,1.7,21.56,23.3-30.3
+LSTM+TFT,6.8,6.71,-3.05,-1.56,1.72,1.7,21.68,22.7-29.9

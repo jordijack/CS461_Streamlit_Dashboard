@@ -1,0 +1,46 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "streamlit-demo",
+      "runtimeExecutable": ".venv/Scripts/streamlit.exe",
+      "runtimeArgs": [
+        "run",
+        "app/app.py",
+        "--server.headless",
+        "true",
+        "--server.port",
+        "8501"
+      ],
+      "env": {
+        "CS461_ARTIFACTS": "C:/Users/ACER/AppData/Local/Temp/claude/s/850832455086/scratchpad/demo_artifacts"
+      },
+      "port": 8501
+    },
+    {
+      "name": "streamlit",
+      "runtimeExecutable": ".venv/Scripts/streamlit.exe",
+      "runtimeArgs": [
+        "run",
+        "app/app.py",
+        "--server.headless",
+        "true",
+        "--server.port",
+        "8502"
+      ],
+      "port": 8502
+    },
+    {
+      "name": "deck-preview",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--directory",
+        "C:/Users/ACER/AppData/Local/Temp/claude/s/681956331133/scratchpad/deck/prev"
+      ],
+      "port": 8765
+    }
+  ]
+}

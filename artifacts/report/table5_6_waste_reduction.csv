@@ -1,0 +1,4 @@
+,waste reduction vs MA %,shortage change vs MA %
+LSTM,46.76,8.0
+TFT,46.55,0.02
+LSTM+TFT,47.92,0.96

@@ -1,0 +1,5 @@
+,waste % of demand,shortage % of demand,stock-out rate % of rows,waste (servings),shortage (servings)
+MA(k=12),24.35,13.89,37.91,1816883.0,1036581.0
+LSTM,12.97,15.01,50.46,967235.0,1119555.0
+TFT,13.02,13.9,47.57,971124.0,1036797.0
+LSTM+TFT,12.68,14.03,48.71,946299.0,1046578.0

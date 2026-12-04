@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" font-family="'Leelawadee UI', 'Leelawadee', Tahoma, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#be185d"/></marker></defs><rect width="1000" height="700" fill="#ffffff"/><text x="500" y="42" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">สถาปัตยกรรม LSTM (darts RNNModel) — พยากรณ์ยอดสั่งล่วงหน้า 1 สัปดาห์</text>
+<text x="500" y="68" font-size="14.5" font-weight="400" fill="#4b5563" text-anchor="middle">global model เดียวสำหรับทุก series (สาขา × เมนู) · รวม 53,313 พารามิเตอร์</text>
+<rect x="120" y="560" width="110" height="70" rx="10" fill="#eef2f7" stroke="#64748b" stroke-width="1.6"/>
+<text x="175.0" y="590.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">สัปดาห์ t−25</text>
+<text x="175.0" y="610.4845000000001" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ยอดสั่ง + ตัวแปร</text>
+<rect x="120" y="400" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="175.0" y="430.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="175.0" y="450.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 1 · h=64</text>
+<rect x="120" y="255" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="175.0" y="285.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="175.0" y="305.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 2 · h=64</text>
+<path d="M 175.0 560 L 175.0 472" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 175.0 400 L 175.0 327" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="255" y="560" width="110" height="70" rx="10" fill="#eef2f7" stroke="#64748b" stroke-width="1.6"/>
+<text x="310.0" y="590.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">สัปดาห์ t−24</text>
+<text x="310.0" y="610.4845000000001" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ยอดสั่ง + ตัวแปร</text>
+<rect x="255" y="400" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="310.0" y="430.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="310.0" y="450.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 1 · h=64</text>
+<rect x="255" y="255" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="310.0" y="285.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="310.0" y="305.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 2 · h=64</text>
+<path d="M 310.0 560 L 310.0 472" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 310.0 400 L 310.0 327" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="390" y="560" width="110" height="70" rx="10" fill="#eef2f7" stroke="#64748b" stroke-width="1.6"/>
+<text x="445.0" y="590.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">สัปดาห์ t−23</text>
+<text x="445.0" y="610.4845000000001" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ยอดสั่ง + ตัวแปร</text>
+<rect x="390" y="400" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="430.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="445.0" y="450.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 1 · h=64</text>
+<rect x="390" y="255" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="445.0" y="285.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="445.0" y="305.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 2 · h=64</text>
+<path d="M 445.0 560 L 445.0 472" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 445.0 400 L 445.0 327" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="580.0" y="595" font-size="22" font-weight="700" fill="#6b7280" text-anchor="middle">· · ·</text>
+<text x="580.0" y="435" font-size="22" font-weight="700" fill="#6b7280" text-anchor="middle">· · ·</text>
+<text x="580.0" y="290" font-size="22" font-weight="700" fill="#6b7280" text-anchor="middle">· · ·</text>
+<rect x="660" y="560" width="110" height="70" rx="10" fill="#eef2f7" stroke="#64748b" stroke-width="1.6"/>
+<text x="715.0" y="590.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">สัปดาห์ t−1</text>
+<text x="715.0" y="610.4845000000001" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ยอดสั่ง + ตัวแปร</text>
+<rect x="660" y="400" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="715.0" y="430.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="715.0" y="450.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 1 · h=64</text>
+<rect x="660" y="255" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="715.0" y="285.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="715.0" y="305.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 2 · h=64</text>
+<path d="M 715.0 560 L 715.0 472" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 715.0 400 L 715.0 327" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="795" y="560" width="110" height="70" rx="10" fill="#eef2f7" stroke="#64748b" stroke-width="1.6"/>
+<text x="850.0" y="590.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">สัปดาห์ t</text>
+<text x="850.0" y="610.4845000000001" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ยอดสั่ง + ตัวแปร</text>
+<rect x="795" y="400" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="850.0" y="430.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="850.0" y="450.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 1 · h=64</text>
+<rect x="795" y="255" width="110" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="850.0" y="285.9365" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">LSTM cell</text>
+<text x="850.0" y="305.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#374151">ชั้น 2 · h=64</text>
+<path d="M 850.0 560 L 850.0 472" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 850.0 400 L 850.0 327" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 232 435 L 252 435" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 232 290 L 252 290" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 367 435 L 387 435" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 367 290 L 387 290" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 502 435 L 522 435" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 502 290 L 522 290" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 637 435 L 657 435" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 637 290 L 657 290" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 772 435 L 792 435" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 772 290 L 792 290" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="65" y="430" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">ชั้นที่ 1</text>
+<text x="65" y="448" font-size="13" font-weight="600" fill="#1d4ed8" text-anchor="middle">19,968</text>
+<text x="65" y="285" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">ชั้นที่ 2</text>
+<text x="65" y="303" font-size="13" font-weight="600" fill="#1d4ed8" text-anchor="middle">33,280</text>
+<text x="65" y="590" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">ข้อมูลเข้า</text>
+<text x="65" y="608" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">26 สัปดาห์</text>
+<rect x="200" y="358" width="600" height="28" fill="#ffffff"/>
+<text x="500" y="378" font-size="13" font-weight="400" fill="#4b5563" text-anchor="middle">dropout 0.1 ระหว่างชั้น  ·  ส่งต่อ hidden state (h) และ cell state (c) ไปสัปดาห์ถัดไป</text>
+<rect x="760" y="110" width="180" height="64" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<text x="850.0" y="138.274" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">Linear 64 → 1</text>
+<text x="850.0" y="157.336" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">65 พารามิเตอร์</text>
+<path d="M 850 255 L 850 176" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="760" y="90" width="0" height="0" rx="10" fill="#1f2937" stroke="#111827" stroke-width="1.6"/>
+<text x="760.0" y="95.049" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff"></text>
+<rect x="560" y="112" width="160" height="60" rx="10" fill="#1f2937" stroke="#111827" stroke-width="1.6"/>
+<text x="640.0" y="137.93650000000002" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">ŷ สัปดาห์ t</text>
+<text x="640.0" y="157.4845" text-anchor="middle" font-size="13.5" font-weight="400" fill="#e5e7eb">ยอดสั่งที่พยากรณ์</text>
+<path d="M 760 142 L 722 142" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="500" y="665" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">แต่ละ step: ยอดสั่งสัปดาห์ก่อน (ปรับสเกล) + 11 ตัวแปร: ราคา 2 ค่า, discount, emailer, homepage, is_listed, sin/cos สัปดาห์, price_change, rel_price, cat_promo_share</text>
+<text x="500" y="688" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Loss: L1 (MAE) · Optimizer: Adam lr 0.001 · batch 2048 · สูงสุด 60 epochs + early stopping (patience 5)</text></svg>

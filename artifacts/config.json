@@ -1,0 +1,25 @@
+{
+  "ma_k": 12,
+  "model_cfg": {
+    "input_chunk_length": 26,
+    "hidden": 64,
+    "layers": 2,
+    "dropout": 0.1,
+    "batch_size": 2048,
+    "lr": 0.001,
+    "max_epochs": 60,
+    "patience": 5,
+    "seed": 42,
+    "accelerator": "auto",
+    "loss": "l1",
+    "target_transform": "series_mean",
+    "weight_by_volume": true,
+    "max_samples_per_ts": 52,
+    "progress": true,
+    "promo_features": true,
+    "bias_correct": true
+  },
+  "padding": "left-pad 0 orders, is_listed=0",
+  "horizon": "1 week rolling",
+  "limit_series": null
+}
